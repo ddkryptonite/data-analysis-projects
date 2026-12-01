@@ -1,0 +1,32 @@
+[
+  {
+    "folder": "sql-analysis",
+    "source": "https://github.com/ddkryptonite/SQL-Data-Analysis-",
+    "source_commit": "8b64bdeb7762a29c8fb79957eac6cfcfac8302a7",
+    "original_files_verified": 4
+  },
+  {
+    "folder": "data-science-job-trends",
+    "source": "https://github.com/ddkryptonite/DataScience-Job-Trend-Analysis",
+    "source_commit": "59b500b8fd453afa4d54403f3721e69b732a5bcf",
+    "original_files_verified": 6
+  },
+  {
+    "folder": "excel-fast-food-analysis",
+    "source": "https://github.com/ddkryptonite/Excel-Data-Analysis-",
+    "source_commit": "e160269bdd21530e6d64cfbb76a2768c3a65fc0f",
+    "original_files_verified": 4
+  },
+  {
+    "folder": "world-population-2015",
+    "source": "https://github.com/ddkryptonite/Analyzing-World-Population-in-2015",
+    "source_commit": "bd0b96679ae6796d71340d4da35e1251795d4213",
+    "original_files_verified": 6
+  },
+  {
+    "folder": "automobile-analysis",
+    "source": "https://github.com/ddkryptonite/Analysis-on-Automobile-DataSet",
+    "source_commit": "44bad186d3939a90848fc6db28356cec1c2212de",
+    "original_files_verified": 5
+  }
+]
